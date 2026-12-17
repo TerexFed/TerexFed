@@ -1,12 +1,12 @@
 Hi 👋 My name is Teo
 ====================
 
-Front-end Junior developer
+Software developer
 --------------------------
 
-* 🌍  I'm based in Moscow
+* 🌍  I'm based in Germany
 * ✉️  You can contact me at [terexfed9@gmail.com](mailto:terexfed9@gmail.com)
-* 🧠  I'm learning Vue and React
+* 🧠  I'm learning Java, Pythin and AI Development
 
 ### Skills
 
